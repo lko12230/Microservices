@@ -4,11 +4,10 @@ import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-@EnableEu
-public class ServiceRegistry1Application {
+public class ApiGatewayApplication {
 
 	public static void main(String[] args) {
-		SpringApplication.run(ServiceRegistry1Application.class, args);
+		SpringApplication.run(ApiGatewayApplication.class, args);
 	}
 
 }

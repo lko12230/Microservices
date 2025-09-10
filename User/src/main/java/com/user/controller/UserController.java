@@ -35,7 +35,7 @@ public class UserController {
 		return ResponseEntity.ok(user1);
 	}
 	
-	@GetMapping("/users")
+	@GetMapping("/allusers")
 	public ResponseEntity<List<?>> getAllUsers()
 	{
 		List<User> user1 = userService.getAllUser();
